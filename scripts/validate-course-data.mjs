@@ -197,6 +197,18 @@ checkModuleSyntax("js/firebase.js", firebase);
 if (!coursePage.includes('from "./course-data.js"')) {
   fail("js/course-page.js doit importer ./course-data.js.");
 }
+if (!coursePage.includes("new URLSearchParams(location.search)")) {
+  fail("js/course-page.js doit lire les paramètres de l'URL avec URLSearchParams.");
+}
+if (!/params\.get\(["']level["']\)/.test(coursePage)) {
+  fail("js/course-page.js doit lire le paramètre level.");
+}
+if (!/params\.get\(["']subject["']\)/.test(coursePage)) {
+  fail("js/course-page.js doit lire le paramètre subject.");
+}
+if (!/normalize\(level\)\s*\+\s*["']\|["']\s*\+\s*normalize\(subject\)/.test(coursePage)) {
+  fail("js/course-page.js doit construire la clé du catalogue à partir de level et subject normalisés.");
+}
 if (!headerAuth.includes('from "./firebase.js"')) {
   fail("js/header-auth.js doit importer ./firebase.js.");
 }
