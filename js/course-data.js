@@ -164,7 +164,39 @@ export const courseCatalog = {
         ],
         summary: "Le rapprochement bancaire explique les différences entre le compte Banque de l'entreprise et le relevé bancaire. Il distingue les décalages temporaires des opérations à enregistrer ou à corriger."
       }
-    ],
+    ,
+      {
+        "title": "Opérations de fin d'exercice : stocks, amortissements et régularisations",
+        "objectives": [
+          "Expliquer pourquoi des opérations d'inventaire sont nécessaires avant l'établissement des états financiers.",
+          "Calculer un amortissement linéaire simple à partir du coût amortissable et de la durée d'utilisation.",
+          "Distinguer une variation de stock, une charge à payer et une charge constatée d'avance.",
+          "Analyser l'effet des écritures de régularisation sur le résultat et le bilan."
+        ],
+        "sections": [
+          [
+            "Pourquoi effectuer un inventaire ?",
+            "À la clôture d'un exercice, l'entreprise vérifie ses actifs, ses dettes et les charges et produits qui se rapportent réellement à la période. L'inventaire physique des stocks est rapproché des quantités théoriques. Les écarts doivent être expliqués avant leur traduction comptable. Les travaux d'inventaire permettent de présenter des états financiers cohérents avec la situation à la date de clôture."
+          ],
+          [
+            "Stocks et variation de stock",
+            "Le stock final est évalué selon les règles applicables à la catégorie de biens et à la méthode retenue. Il ne suffit pas de reprendre le montant des achats : il faut tenir compte des quantités réellement détenues et de leur valeur à la clôture. Pour un exercice pédagogique simplifié de marchandises, la variation de stock sert à rattacher au résultat le coût des marchandises consommées ou vendues pendant la période. Les règles précises d'évaluation, de dépréciation et de comptabilisation doivent être vérifiées dans le référentiel applicable."
+          ],
+          [
+            "Amortissement linéaire",
+            "L'amortissement traduit la répartition systématique du montant amortissable d'une immobilisation sur sa durée d'utilisation. Dans le cas linéaire simplifié, l'annuité pleine est égale au montant amortissable divisé par la durée d'utilisation. Exemple : un équipement de 1 200 000 F CFA, sans valeur résiduelle retenue dans l'exercice, utilisé pendant cinq ans, donne une annuité pleine de 240 000 F CFA. La première et la dernière annuité peuvent être calculées au prorata temporis selon la date de mise en service et les règles applicables. L'amortissement n'est pas une sortie de trésorerie de l'année : il constate la consommation des avantages économiques de l'actif."
+          ],
+          [
+            "Charges et produits à rattacher à la période",
+            "Une charge à payer correspond à une charge relative à l'exercice dont la facture ou le paiement intervient ultérieurement. Une charge constatée d'avance a déjà été enregistrée ou payée, mais concerne en tout ou partie une période future. Le même raisonnement s'applique aux produits à recevoir et aux produits constatés d'avance. Le rattachement vise à ne pas déformer le résultat en fonction de la seule date de paiement ou d'encaissement."
+          ],
+          [
+            "Contrôles avant les états financiers",
+            "Après les écritures d'inventaire, l'entreprise vérifie les pièces justificatives, les calculs, la cohérence des soldes et l'égalité débit-crédit. Elle examine notamment les stocks, les immobilisations, les créances, les dettes et les régularisations. Les écritures doivent être documentées et enregistrées dans la période appropriée. Les comptes et traitements exacts dépendent du SYSCOHADA applicable et de la nature de l'opération ; ce support ne remplace pas la consultation du texte comptable officiel."
+          ]
+        ],
+        "summary": "Les opérations d'inventaire ajustent les comptes à la réalité de la clôture : stocks, amortissements et rattachement des charges et produits. Elles précèdent l'établissement des états financiers et doivent être justifiées par des éléments vérifiables."
+      }],
     exercises:[
       {question:"Une entreprise possède du matériel, des stocks et de l'argent en banque. Dans quelle partie du bilan ces éléments sont-ils présentés ?",answer:"À l'actif du bilan.",explanation:"Ce sont des éléments de patrimoine contrôlés par l'entreprise et présentés parmi ses actifs."},
       {question:"Une entreprise réalise 2 500 000 F CFA de produits et 1 900 000 F CFA de charges. Quel est son résultat ?",answer:"600 000 F CFA de bénéfice.",explanation:"Résultat = 2 500 000 − 1 900 000 = 600 000 F CFA. Les produits sont supérieurs aux charges."},
@@ -198,6 +230,9 @@ export const courseCatalog = {
         explanation: "Il s'agit de décalages temporaires. L'état de rapprochement les présente séparément afin d'expliquer l'écart entre les deux documents."
       }
     ],
+      {"question":"Un équipement coûte 1 200 000 F CFA. Sa valeur résiduelle est supposée nulle et sa durée d'utilisation est de cinq ans. Calculez l'annuité linéaire pleine.","answer":"240 000 F CFA par an.","explanation":"Annuité = (1 200 000 − 0) ÷ 5 = 240 000 F CFA. L'exercice suppose une année complète d'utilisation."},
+      {"question":"Une entreprise a payé le 1er octobre une assurance annuelle de 120 000 F CFA couvrant du 1er octobre au 30 septembre suivant. Quelle part concerne les trois derniers mois de l'exercice clos le 31 décembre ?","answer":"30 000 F CFA concernent l'exercice ; 90 000 F CFA constituent une charge constatée d'avance.","explanation":"La charge mensuelle est de 120 000 ÷ 12 = 10 000 F CFA. Trois mois concernent l'exercice (30 000) et neuf mois la période suivante (90 000)."},
+      {"question":"À la clôture, une facture d'électricité de 45 000 F CFA relative à décembre n'a pas encore été reçue. Quel principe faut-il appliquer ?","answer":"Rattacher la charge à l'exercice de décembre en constatant une charge à payer, selon le traitement comptable applicable.","explanation":"La date de réception ou de paiement de la facture ne change pas la période à laquelle la consommation se rapporte. La pièce et l'estimation doivent être documentées."},
     quiz:[
       {q:"Quel est le rôle principal de la comptabilité ?",options:["Enregistrer et communiquer une information financière","Fixer tous les prix du marché","Remplacer les décisions du dirigeant"],correct:0,why:"La comptabilité fournit une information structurée sur le patrimoine et l'activité."},
       {q:"Où présente-t-on généralement les dettes envers les fournisseurs dans le bilan ?",options:["À l'actif","Au passif","Dans les produits"],correct:1,why:"Les dettes sont des ressources de financement et figurent au passif."},
@@ -235,7 +270,10 @@ export const courseCatalog = {
         why: "Les frais confirmés doivent être enregistrés afin que la comptabilité reflète l'opération."
       }
     ]
-  }
+ ,
+      {"q":"L'amortissement linéaire répartit principalement :","options":["Le coût amortissable sur la durée d'utilisation","Le paiement d'un fournisseur sur plusieurs jours","Le chiffre d'affaires sur les clients"],"correct":0,"why":"Il répartit systématiquement le montant amortissable sur la durée d'utilisation retenue."},
+      {"q":"Une assurance payée d'avance qui couvre une période future constitue :","options":["Une charge à payer","Une charge constatée d'avance","Un produit à recevoir"],"correct":1,"why":"La fraction relative à la période future ne doit pas rester entièrement en charge de l'exercice clos."},
+      {"q":"Une facture non reçue à la clôture pour une consommation déjà réalisée doit être :","options":["Ignorée jusqu'au paiement","Rattachée à l'exercice concerné","Enregistrée comme immobilisation"],"correct":1,"why":"Le rattachement des charges à la bonne période ne dépend pas de la date de réception de la facture."} }
   ,
   
   "L1|Mathématiques": {
