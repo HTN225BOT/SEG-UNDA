@@ -112,7 +112,22 @@ export const courseCatalog = {
         "answer": "Le financement total est de 5 000 000 F CFA. Le prêt entraîne un paiement de 960 000 F CFA en année 1 et de 880 000 F CFA en année 2, pour 240 000 F CFA d'intérêts au total. Le nouvel investisseur détient théoriquement 16,67 % du capital.",
         "explanation": "Le plan équilibre le projet : 1 800 000 + 1 600 000 + 1 600 000 = 5 000 000 F CFA. Le capital remboursé chaque année est de 800 000 F CFA. Année 1 : intérêts = 1 600 000 × 10 % = 160 000 F CFA, paiement = 960 000 F CFA. Année 2 : intérêts = 800 000 × 10 % = 80 000 F CFA, paiement = 880 000 F CFA. Les intérêts totalisent 240 000 F CFA. Valorisation post-money = 8 000 000 + 1 600 000 = 9 600 000 F CFA ; part de l'investisseur = 1 600 000 ÷ 9 600 000 × 100 ≈ 16,67 %. Cette solution réduit le poids de la dette et la dilution par rapport aux deux financements externes pris séparément, mais suppose de trouver un investisseur et d'accepter un partage du capital. Toutes les données sont fictives."
       }
-    ],
+,
+      {
+        question: "Un pays exporte pour 850 milliards de F CFA et importe pour 1 020 milliards de F CFA de biens. Calculez son solde commercial simplifié.",
+        answer: "−170 milliards de F CFA : le solde est déficitaire.",
+        explanation: "Solde commercial = exportations − importations = 850 − 1 020 = −170 milliards de F CFA."
+      },
+      {
+        question: "Expliquez pourquoi un déficit commercial ne suffit pas à conclure que la balance des paiements entière est déficitaire.",
+        answer: "Parce que la balance des paiements comprend aussi les services, les revenus, les transferts et les opérations en capital et financières.",
+        explanation: "Le solde des biens n'est qu'une composante des transactions extérieures. Les autres postes et les opérations de financement doivent aussi être examinés."
+      },
+      {
+        question: "Une entreprise ivoirienne achète une machine à un fournisseur étranger. S'agit-il d'une exportation ou d'une importation pour la Côte d'Ivoire ?",
+        answer: "D'une importation de bien.",
+        explanation: "Le bien entre dans l'économie ivoirienne depuis l'étranger. Le paiement associé constitue une transaction avec un non-résident."
+      }    ],
     quiz:[
       {q:"Quel est le problème central étudié par l'économie ?",options:["La rareté et les choix","Uniquement la monnaie","Uniquement les entreprises"],correct:0,why:"L'économie étudie les choix effectués avec des ressources limitées."},
       {q:"Quel agent fournit notamment du travail et consomme des biens et services ?",options:["Les ménages","La banque centrale uniquement","Les administrations uniquement"],correct:0,why:"Les ménages sont à la fois consommateurs et fournisseurs de facteurs de production, notamment le travail."},
@@ -131,7 +146,25 @@ export const courseCatalog = {
         "correct": 1,
         "why": "Un apport en capital renforce les fonds propres sans créer, en principe, une échéance contractuelle de remboursement comparable à celle d'un prêt. En contrepartie, le nouvel investisseur reçoit des titres et les associés existants voient leur pourcentage de détention diminuer."
       }
-    ]
+,
+      {
+        q: "Les exportations de biens correspondent :",
+        options: ["Aux ventes de biens vers le reste du monde", "Aux achats de biens auprès du reste du monde", "Aux dépenses publiques intérieures"],
+        correct: 0,
+        why: "Les exportations sont les ventes de biens réalisées à destination de non-résidents."
+      },
+      {
+        q: "La balance des paiements retrace principalement :",
+        options: ["Les seules recettes fiscales de l'État", "Les transactions entre résidents et non-résidents sur une période", "Uniquement les ventes de marchandises"],
+        correct: 1,
+        why: "Elle regroupe les transactions extérieures, au-delà du seul commerce de biens."
+      },
+      {
+        q: "Un solde commercial négatif signifie que :",
+        options: ["Les exportations dépassent les importations", "Les importations de biens dépassent les exportations de biens", "La monnaie nationale a nécessairement perdu toute sa valeur"],
+        correct: 1,
+        why: "Le solde commercial simplifié est calculé par exportations moins importations."
+      }    ]
   }
   ,
   "L1|Comptabilité générale": {
