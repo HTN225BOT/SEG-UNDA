@@ -58,7 +58,22 @@ export const courseCatalog = {
         ],
         "summary": "L'autofinancement préserve l'indépendance mais peut être insuffisant ; le crédit évite la dilution mais impose des échéances ; l'apport en capital renforce les fonds propres mais partage la propriété. Une comparaison utile calcule le besoin, le coût, les remboursements, la marge de trésorerie et la dilution. Les données de l'étude Atelier Naya sont entièrement fictives et les calculs sont simplifiés."
       },
-    ],
+,
+      {
+        title: "Échanges internationaux et balance des paiements",
+        objectives: [
+          "Distinguer exportations et importations de biens et services.",
+          "Expliquer le rôle du taux de change dans les échanges internationaux.",
+          "Lire les grandes catégories d'une balance des paiements simplifiée."
+        ],
+        sections: [
+          ["Échanges internationaux", "Les échanges internationaux permettent aux économies d'acheter à l'étranger des biens et services et de vendre leur production à des partenaires. Les exportations correspondent aux ventes vers le reste du monde ; les importations correspondent aux achats auprès du reste du monde. Leur évolution dépend notamment des prix relatifs, des revenus, de la qualité, des coûts de transport et des accords commerciaux."],
+          ["Taux de change et compétitivité", "Le taux de change exprime le prix d'une monnaie par rapport à une autre. Une variation du taux de change modifie le coût relatif des biens importés et exportés, mais ses effets dépendent des contrats, des délais d'ajustement, du contenu importé de la production et de la réaction de la demande. Dans l'UEMOA, le franc CFA est lié à l'euro selon un régime de change fixe : il faut donc éviter de présenter sa valeur comme une monnaie flottant librement chaque jour face à l'euro."],
+          ["Balance des paiements", "La balance des paiements retrace, sur une période, les transactions entre résidents et non-résidents. Elle comprend notamment le compte courant (biens, services, revenus et transferts courants), le compte de capital et le compte financier. Les conventions comptables et les postes détaillés doivent être consultés dans les statistiques officielles ; un solde commercial positif ne signifie pas à lui seul que tous les comptes extérieurs sont excédentaires."],
+          ["Interpréter les soldes", "Un déficit commercial signifie que la valeur des importations de biens dépasse celle des exportations de biens sur la période et selon la méthode retenue. Il peut être financé par des entrées de capitaux, des transferts ou d'autres opérations extérieures. L'analyse doit donc considérer l'ensemble des comptes, la soutenabilité du financement et le contexte économique." ]
+        ],
+        summary: "Les échanges extérieurs relient une économie à ses partenaires. Leur analyse distingue les flux de biens et services, les effets possibles du change et l'ensemble des comptes de la balance des paiements."
+      }    ],
     exercises:[
       {question:"Une étudiante choisit de consacrer deux heures à réviser plutôt qu'à travailler. Comment appelle-t-on la valeur de la meilleure option abandonnée ?",answer:"Le coût d'opportunité.",explanation:"Le coût d'opportunité est la valeur de la meilleure alternative à laquelle on renonce."},
       {question:"Quel agent économique produit principalement des biens et services marchands ?",answer:"L'entreprise.",explanation:"Les entreprises réalisent principalement une production marchande, vendue à un prix économiquement significatif."},
