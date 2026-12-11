@@ -58,7 +58,6 @@ export const courseCatalog = {
         ],
         "summary": "L'autofinancement préserve l'indépendance mais peut être insuffisant ; le crédit évite la dilution mais impose des échéances ; l'apport en capital renforce les fonds propres mais partage la propriété. Une comparaison utile calcule le besoin, le coût, les remboursements, la marge de trésorerie et la dilution. Les données de l'étude Atelier Naya sont entièrement fictives et les calculs sont simplifiés."
       },
-,
       {
         title: "Échanges internationaux et balance des paiements",
         objectives: [
