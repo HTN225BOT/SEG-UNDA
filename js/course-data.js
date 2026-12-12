@@ -391,7 +391,23 @@ export const courseCatalog = {
         ],
         summary: "Le seuil de rentabilité relie les coûts, le prix de vente et le volume d'activité. Il permet d'estimer le niveau de ventes nécessaire pour couvrir les coûts, à condition de respecter les hypothèses du modèle."
       }
-    ],
+,
+      {
+        title: "Statistiques descriptives : résumer une série de données",
+        objectives: [
+          "Construire un tableau d'effectifs et de fréquences à partir d'une série simple.",
+          "Calculer et interpréter la moyenne, la médiane et le mode.",
+          "Mesurer la dispersion avec l'étendue et l'écart-type dans des cas accessibles."
+        ],
+        sections: [
+          ["Organiser les données", "Une série statistique rassemble des observations portant sur un caractère. On distingue les effectifs, qui comptent les observations, des fréquences, qui rapportent chaque effectif à l'effectif total. La somme des fréquences vaut 1, soit 100 %."],
+          ["Moyenne et médiane", "La moyenne arithmétique est la somme des valeurs divisée par leur nombre. Pour des données regroupées, on pondère chaque valeur par son effectif. La médiane partage une série ordonnée en deux groupes contenant chacun au moins la moitié des observations ; sa détermination dépend de l'effectif total."],
+          ["Mode et lecture d'une distribution", "Le mode est la valeur ou modalité la plus fréquente. Une série peut avoir plusieurs modes ou ne pas présenter de mode unique. Le choix entre moyenne, médiane et mode dépend de la forme de la distribution et de la question étudiée."],
+          ["Mesurer la dispersion", "L'étendue est la différence entre la valeur maximale et la valeur minimale. La variance mesure la moyenne des carrés des écarts à la moyenne ; l'écart-type est sa racine carrée et s'exprime dans la même unité que les données. Pour une série de population, on divise la somme des carrés des écarts par l'effectif total."],
+          ["Application économique", "Pour les ventes journalières fictives de 10, 12, 12, 14 et 22 unités, la moyenne est 14 unités, la médiane est 12 et le mode est 12. L'écart entre moyenne et médiane signale l'influence de la journée à 22 unités. Les indicateurs doivent être interprétés avec le contexte et l'unité." ]
+        ],
+        summary: "Les indicateurs de tendance centrale résument le centre d'une distribution, tandis que les indicateurs de dispersion décrivent l'écart entre les observations. Aucun indicateur ne remplace l'examen des données et de leur contexte."
+      }    ],
     exercises: [
       {question:"Calculez 8 + 3 × (12 − 4) ÷ 2.",answer:"20.",explanation:"On calcule d'abord la parenthèse : 12 − 4 = 8. Puis la multiplication et la division de gauche à droite : 3 × 8 ÷ 2 = 24 ÷ 2 = 12. Enfin 8 + 12 = 20."},
       {question:"Un article coûte 40 000 F CFA. Son prix augmente de 15 %. Quel est son nouveau prix ?",answer:"46 000 F CFA.",explanation:"La hausse vaut 0,15 × 40 000 = 6 000 F CFA. Le nouveau prix est 40 000 + 6 000 = 46 000 F CFA, soit 40 000 × 1,15."},
@@ -414,7 +430,10 @@ export const courseCatalog = {
         answer: "Le point mort estimé est de 180 jours. La marge de sécurité est de 60 unités.",
         explanation: "Avec des ventes régulières, le point mort est (150 / 300) × 360 = 180 jours. Pour 210 unités vendues, la marge de sécurité est 210 − 150 = 60 unités. Son taux est 60 / 210 × 100, soit environ 28,57 %. Le calcul du point mort dépend de l'hypothèse de régularité des ventes."
       }
-    ],
+
+      ,{question:"Une série de ventes quotidiennes est : 8, 10, 10, 12 et 20 unités. Calculez la moyenne et la médiane.",answer:"Moyenne : 12 unités. Médiane : 10 unités.",explanation:"La somme vaut 60 pour 5 observations, donc la moyenne est 60/5 = 12. La série est ordonnée et sa valeur centrale est 10."},
+      {question:"Les notes sont 6, 8, 8, 10 et 13. Déterminez le mode et l'étendue.",answer:"Mode : 8. Étendue : 7.",explanation:"La valeur 8 apparaît deux fois, plus que les autres. L'étendue vaut 13 − 6 = 7."},
+      {question:"Expliquez pourquoi la médiane peut mieux représenter un revenu typique lorsque quelques revenus sont très élevés.",answer:"La médiane est moins sensible aux valeurs extrêmes que la moyenne.",explanation:"Une valeur très élevée augmente fortement la moyenne, alors que la médiane dépend surtout de la position centrale dans la série ordonnée."}    ],
     quiz: [
       {q:"Combien vaut 20 % de 50 000 F CFA ?",options:["5 000 F CFA","10 000 F CFA","20 000 F CFA"],correct:1,why:"20 % = 0,20 et 0,20 × 50 000 = 10 000 F CFA."},
       {q:"Quelle est la forme développée de 4(x + 3) ?",options:["4x + 3","4x + 12","x + 12"],correct:1,why:"La distributivité donne 4 × x + 4 × 3 = 4x + 12."},
@@ -440,6 +459,9 @@ export const courseCatalog = {
         correct: 0,
         why: "La formule proportionnelle en jours suppose une activité régulière. En cas de saisonnalité, il faut tenir compte du calendrier réel des ventes."
       }
+      ,{q:"La fréquence d'une modalité est :",options:["Son effectif divisé par l'effectif total","La valeur maximale de la série","La somme des valeurs"],correct:0,why:"Une fréquence rapporte un effectif à l'effectif total."},
+      {q:"La médiane d'une série ordonnée correspond :",options:["Toujours à la moyenne","À une valeur qui partage les observations en deux groupes","À la valeur la plus fréquente uniquement"],correct:1,why:"La médiane est déterminée par la position centrale des observations ordonnées."},
+      {q:"L'écart-type s'exprime :",options:["Dans la même unité que les données","Toujours en pourcentage","Dans l'unité au carré"],correct:0,why:"L'écart-type est la racine carrée de la variance et retrouve l'unité initiale."}
     ]
   }
   ,
