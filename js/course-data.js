@@ -549,6 +549,25 @@ export const courseCatalog = {
         ],
         summary: "Une organisation fonctionne mieux lorsque les tâches, les responsabilités, les délais et les moyens sont explicites. La délégation donne une marge d'action encadrée et le suivi du processus permet de coordonner les activités et de corriger les difficultés."
       }
+
+      ,
+      {
+        title: "Gestion des stocks et approvisionnements",
+        objectives: [
+          "Expliquer le rôle des stocks dans la continuité de l'activité.",
+          "Distinguer stock minimum, stock de sécurité et stock d'alerte.",
+          "Calculer un besoin de réapprovisionnement à partir de données simples.",
+          "Relier le suivi des stocks aux achats, aux ventes et à la trésorerie."
+        ],
+        sections: [
+          ["Pourquoi détenir un stock ?", "Le stock regroupe les biens détenus par une organisation pour être vendus, transformés ou utilisés dans son activité. Il peut éviter les ruptures et permettre de répondre aux commandes, mais il immobilise des ressources financières et entraîne des coûts de stockage, de manutention, d'assurance ou d'obsolescence. Le niveau recherché doit donc tenir compte de la demande, des délais d'approvisionnement et des moyens disponibles."],
+          ["Les niveaux de stock", "Le stock minimum correspond à un seuil opérationnel défini pour éviter de descendre sous un niveau jugé nécessaire dans les conditions retenues. Le stock de sécurité est une réserve destinée à absorber une variation imprévue de la demande ou un retard de livraison. Le stock d'alerte est le niveau à partir duquel une action de réapprovisionnement doit être déclenchée. Ces notions sont liées, mais leur définition précise dépend de la méthode de gestion adoptée par l'entreprise."],
+          ["Calculer un besoin simple", "Une méthode pédagogique consiste à estimer la consommation pendant le délai de livraison, puis à ajouter une réserve de sécurité. Par exemple, si une PME utilise en moyenne 8 unités par jour, que le délai habituel est de 5 jours et que la réserve souhaitée est de 12 unités, le seuil d'alerte indicatif est de 8 × 5 + 12 = 52 unités. Ce calcul suppose une consommation moyenne stable ; il doit être adapté si la demande ou les délais varient."],
+          ["Le processus d'approvisionnement", "Le suivi peut comprendre l'observation du stock, le déclenchement d'une demande d'achat, la comparaison des fournisseurs, la validation de la commande, la réception et le contrôle des quantités et de la qualité. Chaque étape doit préciser qui agit et quelles informations sont transmises. Une commande reçue doit être rapprochée des documents attendus avant que le stock soit mis à jour."],
+          ["Coût, fiabilité et coordination", "Une commande trop fréquente peut augmenter les coûts administratifs et de transport ; une commande trop importante peut immobiliser de la trésorerie et accroître les risques de perte ou d'obsolescence. La gestion des stocks doit donc être coordonnée avec les ventes, la production, les achats et la finance. Les seuils sont des outils d'aide à la décision : ils ne remplacent pas l'analyse des événements inhabituels ni le contrôle physique des articles."]
+        ],
+        summary: "La gestion des stocks cherche un équilibre entre disponibilité des produits, coût de détention et trésorerie. Des seuils simples et un processus d'approvisionnement clairement réparti aident à prévenir les ruptures et les achats inadaptés."
+      }
     ],
     exercises: [
       {question:"Une organisation souhaite augmenter le nombre de clients servis sans dépasser ses ressources actuelles. Quelles informations devrait-elle analyser avant de décider d'une action ?",answer:"Elle devrait notamment analyser la demande, ses capacités opérationnelles, ses coûts, ses ressources disponibles et les contraintes de son environnement.",explanation:"Une décision de gestion ne repose pas sur un seul chiffre. Il faut relier l'objectif aux ressources, aux contraintes et aux conséquences possibles pour les différentes fonctions."},
@@ -571,6 +590,18 @@ export const courseCatalog = {
         question: "Pour une commande, l'entreprise enchaîne l'enregistrement, la vérification du stock, la production, le contrôle qualité et la livraison. Deux commandes ont été livrées en retard parce que le stock n'avait pas été confirmé à temps. À quelle étape agir en priorité et quelle mesure de coordination proposer ?",
         answer: "Il faut d'abord sécuriser la vérification du stock, avant de confirmer une date de production ou de livraison. Une mesure possible est d'imposer une confirmation de disponibilité, avec un responsable et un délai, avant le lancement de la commande.",
         explanation: "Le retard apparaît ici au moment où l'information sur le stock manque. Une étape de validation et une transmission claire entre la personne qui enregistre la commande et celle qui suit les stocks réduisent le risque de promettre une livraison impossible. Le processus doit ensuite être suivi pour vérifier l'effet de la mesure."
+      }
+
+      ,
+      {
+        question: "Une PME consomme en moyenne 8 unités par jour. Le délai habituel de livraison est de 5 jours et elle souhaite conserver une réserve de sécurité de 12 unités. Calculez le stock d'alerte indicatif selon la méthode présentée.",
+        answer: "Le stock d'alerte indicatif est de 8 × 5 + 12 = 52 unités.",
+        explanation: "La consommation pendant le délai est de 40 unités. En ajoutant la réserve de sécurité de 12 unités, on obtient 52 unités. Ce seuil repose sur une consommation moyenne et un délai supposés stables."
+      },
+      {
+        question: "Une entreprise constate que des produits restent longtemps en magasin alors que certains articles demandés sont régulièrement en rupture. Citez deux informations à examiner et une action de coordination possible.",
+        answer: "Elle peut examiner la fréquence des ventes, les quantités disponibles, les délais fournisseurs et les dates de dernière sortie. Elle peut ensuite rapprocher les prévisions de vente des décisions d'achat et définir des seuils de réapprovisionnement par article.",
+        explanation: "Un stock global élevé ne garantit pas que les bons produits soient disponibles. L'analyse doit être menée par référence et reliée aux ventes, aux achats et à la trésorerie."
       }
     ],
     quiz: [
@@ -597,6 +628,20 @@ export const courseCatalog = {
         options: ["Pour vérifier la faisabilité de l'engagement pris envers le client", "Pour supprimer le contrôle qualité", "Pour éviter d'enregistrer la commande"],
         correct: 0,
         why: "La disponibilité des ressources influence le délai réalisable. Une confirmation préalable limite les promesses irréalistes et facilite la coordination."
+      }
+
+      ,
+      {
+        q: "Quel est l'objectif principal d'un stock de sécurité ?",
+        options: ["Absorber une variation imprévue de la demande ou un retard de livraison", "Garantir que tous les produits seront vendus", "Éviter tout contrôle à la réception"],
+        correct: 0,
+        why: "Le stock de sécurité constitue une réserve face à certaines incertitudes de consommation ou d'approvisionnement."
+      },
+      {
+        q: "Avec une consommation de 8 unités par jour, un délai de 5 jours et une réserve de 12 unités, quel est le seuil d'alerte indicatif ?",
+        options: ["40 unités", "52 unités", "60 unités"],
+        correct: 1,
+        why: "La consommation pendant le délai est de 8 × 5 = 40 unités ; en ajoutant 12 unités de sécurité, on obtient 52."
       }
     ]
   },
