@@ -265,6 +265,12 @@ export const courseCatalog = {
       {question:"Après les écritures d'inventaire, une entreprise présente 3 600 000 F CFA de produits et 3 150 000 F CFA de charges. Déterminez le résultat simplifié.",answer:"Un bénéfice de 450 000 F CFA.",explanation:"Résultat = produits − charges = 3 600 000 − 3 150 000 = 450 000 F CFA. Le calcul suppose que tous les produits et charges de la période ont été correctement rattachés."},
       {question:"À la clôture, l'actif d'une entreprise est de 7 800 000 F CFA et ses dettes de 2 300 000 F CFA. Calculez les capitaux propres nécessaires à l'équilibre du bilan.",answer:"5 500 000 F CFA.",explanation:"Capitaux propres = Actif − Dettes = 7 800 000 − 2 300 000 = 5 500 000 F CFA, dans le modèle simplifié."},
       {question:"Une balance après inventaire présente 4 250 000 F CFA de soldes débiteurs et 4 250 000 F CFA de soldes créditeurs. Peut-on conclure que les comptes ne comportent aucune erreur ?",answer:"Non. Seul l'équilibre arithmétique est vérifié ; des omissions, erreurs d'imputation ou doubles enregistrements restent possibles.",explanation:"Il faut compléter le contrôle des totaux par le pointage des pièces, la vérification des soldes et l'examen de l'exhaustivité et du rattachement des opérations."}],
+      ,
+      {
+        question: "Lors d'un rapprochement bancaire, le relevé indique 515 000 F CFA. Un dépôt de 80 000 F CFA déjà comptabilisé par l'entreprise n'apparaît pas encore sur le relevé, tandis qu'un chèque émis et comptabilisé de 45 000 F CFA n'a pas encore été débité. Quel solde ajusté obtient-on côté relevé ?",
+        answer: "550 000 F CFA.",
+        explanation: "Solde ajusté = 515 000 + 80 000 − 45 000 = 550 000 F CFA. Le dépôt en circulation augmente le solde bancaire à venir ; le chèque non présenté le diminuera lorsqu'il sera débité. Ces deux éléments ne doivent pas être enregistrés une seconde fois dans les livres."
+      }
     quiz:[
       {q:"Quel est le rôle principal de la comptabilité ?",options:["Enregistrer et communiquer une information financière","Fixer tous les prix du marché","Remplacer les décisions du dirigeant"],correct:0,why:"La comptabilité fournit une information structurée sur le patrimoine et l'activité."},
       {q:"Où présente-t-on généralement les dettes envers les fournisseurs dans le bilan ?",options:["À l'actif","Au passif","Dans les produits"],correct:1,why:"Les dettes sont des ressources de financement et figurent au passif."},
@@ -304,7 +310,13 @@ export const courseCatalog = {
     ,{"q":"L'amortissement linéaire répartit principalement :","options":["Le coût amortissable sur la durée d'utilisation","Le paiement d'un fournisseur sur plusieurs jours","Le chiffre d'affaires sur les clients"],"correct":0,"why":"Il répartit systématiquement le montant amortissable sur la durée d'utilisation."},{"q":"Une assurance payée d'avance qui couvre une période future constitue :","options":["Une charge à payer","Une charge constatée d'avance","Un produit à recevoir"],"correct":1,"why":"La fraction relative à la période future ne doit pas rester entièrement en charge de l'exercice clos."},{"q":"Une facture non reçue à la clôture pour une consommation déjà réalisée doit être :","options":["Ignorée jusqu'au paiement","Rattachée à l'exercice concerné","Enregistrée comme immobilisation"],"correct":1,"why":"Le rattachement des charges à la bonne période ne dépend pas de la date de réception de la facture."},
       {q:"La balance après inventaire est établie principalement après :",options:["Les écritures de régularisation et d'inventaire","La clôture de tous les comptes sans contrôle","La seule réception des relevés bancaires"],correct:0,why:"Elle reprend les soldes après prise en compte des travaux d'inventaire et des régularisations."},
       {q:"Le compte de résultat présente principalement :",options:["La situation patrimoniale à une date","Les produits et charges d'une période","Uniquement les mouvements bancaires"],correct:1,why:"Il sert à déterminer le résultat de la période à partir des produits et des charges."},
-      {q:"Une balance équilibrée prouve-t-elle que toutes les opérations sont exactes et exhaustives ?",options:["Oui, dans tous les cas","Non, elle vérifie seulement l'équilibre arithmétique","Oui, si la banque est positive"],correct:1,why:"Une omission ou une erreur d'imputation peut ne pas rompre l'égalité débit-crédit."}]
+      {q:"Une balance équilibrée prouve-t-elle que toutes les opérations sont exactes et exhaustives ?",options:["Oui, dans tous les cas","Non, elle vérifie seulement l'équilibre arithmétique","Oui, si la banque est positive"],correct:1,why:"Une omission ou une erreur d'imputation peut ne pas rompre l'égalité débit-crédit."},
+      {
+        q: "Dans un rapprochement bancaire, quel élément doit normalement donner lieu à une écriture dans les comptes de l'entreprise après vérification ?",
+        options: ["Un chèque déjà enregistré mais non encore débité par la banque", "Des frais bancaires figurant sur le relevé et encore absents du grand livre", "Un dépôt déjà enregistré mais pas encore porté au relevé"],
+        correct: 1,
+        why: "Les frais bancaires connus de la banque mais absents des livres doivent être comptabilisés. Les chèques et dépôts déjà enregistrés sont des décalages temporaires à rapprocher, pas à enregistrer une seconde fois."
+      }]
   }
   ,
   
