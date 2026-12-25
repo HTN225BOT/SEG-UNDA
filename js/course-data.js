@@ -419,7 +419,21 @@ export const courseCatalog = {
           ["Application économique", "Pour les ventes journalières fictives de 10, 12, 12, 14 et 22 unités, la moyenne est 14 unités, la médiane est 12 et le mode est 12. L'écart entre moyenne et médiane signale l'influence de la journée à 22 unités. Les indicateurs doivent être interprétés avec le contexte et l'unité." ]
         ],
         summary: "Les indicateurs de tendance centrale résument le centre d'une distribution, tandis que les indicateurs de dispersion décrivent l'écart entre les observations. Aucun indicateur ne remplace l'examen des données et de leur contexte."
-      }    ],
+      }    ,
+      {
+        title: "Intérêts simples et escompte commercial",
+        objectives: [
+          "Identifier le capital, le taux, la durée et l'intérêt dans une opération financière simple.",
+          "Calculer un intérêt simple en respectant la convention de durée indiquée.",
+          "Distinguer l'intérêt simple de l'escompte commercial."
+        ],
+        sections: [
+          ["Les éléments d'une opération financière", "Le capital est la somme mise à disposition. Le taux exprime la rémunération ou le coût pour une période de référence. La durée doit être exprimée dans une unité compatible avec le taux. Avant tout calcul, il faut relever les données et vérifier la convention de temps donnée dans l'énoncé."],
+          ["Calcul de l'intérêt simple", "Lorsque le taux annuel est exprimé en pourcentage et la durée en jours, une convention sur 360 jours conduit à I = C × t × n / 36 000. Avec une convention de 365 jours, le dénominateur devient 36 500. La convention imposée par l'exercice doit toujours être respectée."],
+          ["Valeur acquise et escompte commercial", "La valeur acquise est la somme du capital et des intérêts lorsque ceux-ci sont ajoutés au capital. L'escompte commercial est une retenue calculée sur la valeur nominale d'un effet avant son échéance ; il dépend notamment du taux et du temps restant à courir. Il ne faut pas confondre cette retenue avec l'intérêt calculé sur un capital prêté."]
+        ],
+        summary: "Pour résoudre une opération financière simple, identifier les données, convertir la durée selon la convention annoncée et vérifier l'unité du résultat."
+      }],
     exercises: [
       {question:"Calculez 8 + 3 × (12 − 4) ÷ 2.",answer:"20.",explanation:"On calcule d'abord la parenthèse : 12 − 4 = 8. Puis la multiplication et la division de gauche à droite : 3 × 8 ÷ 2 = 24 ÷ 2 = 12. Enfin 8 + 12 = 20."},
       {question:"Un article coûte 40 000 F CFA. Son prix augmente de 15 %. Quel est son nouveau prix ?",answer:"46 000 F CFA.",explanation:"La hausse vaut 0,15 × 40 000 = 6 000 F CFA. Le nouveau prix est 40 000 + 6 000 = 46 000 F CFA, soit 40 000 × 1,15."},
@@ -445,7 +459,12 @@ export const courseCatalog = {
 
       ,{question:"Une série de ventes quotidiennes est : 8, 10, 10, 12 et 20 unités. Calculez la moyenne et la médiane.",answer:"Moyenne : 12 unités. Médiane : 10 unités.",explanation:"La somme vaut 60 pour 5 observations, donc la moyenne est 60/5 = 12. La série est ordonnée et sa valeur centrale est 10."},
       {question:"Les notes sont 6, 8, 8, 10 et 13. Déterminez le mode et l'étendue.",answer:"Mode : 8. Étendue : 7.",explanation:"La valeur 8 apparaît deux fois, plus que les autres. L'étendue vaut 13 − 6 = 7."},
-      {question:"Expliquez pourquoi la médiane peut mieux représenter un revenu typique lorsque quelques revenus sont très élevés.",answer:"La médiane est moins sensible aux valeurs extrêmes que la moyenne.",explanation:"Une valeur très élevée augmente fortement la moyenne, alors que la médiane dépend surtout de la position centrale dans la série ordonnée."}    ],
+      {question:"Expliquez pourquoi la médiane peut mieux représenter un revenu typique lorsque quelques revenus sont très élevés.",answer:"La médiane est moins sensible aux valeurs extrêmes que la moyenne.",explanation:"Une valeur très élevée augmente fortement la moyenne, alors que la médiane dépend surtout de la position centrale dans la série ordonnée."}    ,
+      {
+        question: "Un capital de 900 000 F CFA est placé à intérêt simple au taux annuel de 5 % pendant 120 jours. Calcule l'intérêt en retenant l'année commerciale de 360 jours.",
+        answer: "L'intérêt est de 15 000 F CFA.",
+        explanation: "I = 900 000 × 5 × 120 / 36 000 = 15 000 F CFA. Le taux est annuel et la durée est exprimée en jours sur une base de 360 jours."
+      }],
     quiz: [
       {q:"Combien vaut 20 % de 50 000 F CFA ?",options:["5 000 F CFA","10 000 F CFA","20 000 F CFA"],correct:1,why:"20 % = 0,20 et 0,20 × 50 000 = 10 000 F CFA."},
       {q:"Quelle est la forme développée de 4(x + 3) ?",options:["4x + 3","4x + 12","x + 12"],correct:1,why:"La distributivité donne 4 × x + 4 × 3 = 4x + 12."},
@@ -474,7 +493,13 @@ export const courseCatalog = {
       ,{q:"La fréquence d'une modalité est :",options:["Son effectif divisé par l'effectif total","La valeur maximale de la série","La somme des valeurs"],correct:0,why:"Une fréquence rapporte un effectif à l'effectif total."},
       {q:"La médiane d'une série ordonnée correspond :",options:["Toujours à la moyenne","À une valeur qui partage les observations en deux groupes","À la valeur la plus fréquente uniquement"],correct:1,why:"La médiane est déterminée par la position centrale des observations ordonnées."},
       {q:"L'écart-type s'exprime :",options:["Dans la même unité que les données","Toujours en pourcentage","Dans l'unité au carré"],correct:0,why:"L'écart-type est la racine carrée de la variance et retrouve l'unité initiale."}
-    ]
+    ,
+      {
+        q: "Dans la formule de l'intérêt simple avec un taux annuel en pourcentage et une durée en jours sur 360 jours, quel dénominateur utilise-t-on ?",
+        options: ["360", "3 600", "36 000"],
+        correct: 2,
+        why: "Le taux est exprimé en pourcentage : la division par 100 et la conversion de l'année en 360 jours donnent 36 000."
+      }]
   }
   ,
   "L1|Introduction à la gestion": {
