@@ -72,6 +72,21 @@ export const courseCatalog = {
           ["Interpréter les soldes", "Un déficit commercial signifie que la valeur des importations de biens dépasse celle des exportations de biens sur la période et selon la méthode retenue. Il peut être financé par des entrées de capitaux, des transferts ou d'autres opérations extérieures. L'analyse doit donc considérer l'ensemble des comptes, la soutenabilité du financement et le contexte économique." ]
         ],
         summary: "Les échanges extérieurs relient une économie à ses partenaires. Leur analyse distingue les flux de biens et services, les effets possibles du change et l'ensemble des comptes de la balance des paiements."
+      },
+      {
+        title: "Croissance économique, développement et inégalités",
+        objectives: [
+          "Distinguer la croissance économique du développement humain.",
+          "Interpréter avec prudence le PIB par habitant et ses limites.",
+          "Identifier plusieurs dimensions des inégalités."
+        ],
+        sections: [
+          ["Mesurer la croissance économique", "La croissance économique désigne l'augmentation durable de la production de biens et services d'une économie. Elle est généralement suivie à l'aide de l'évolution du produit intérieur brut en volume, afin de limiter l'effet des variations de prix. Un taux de croissance positif ne renseigne toutefois pas, à lui seul, sur la répartition des revenus ni sur les conditions de vie de chaque groupe."],
+          ["Croissance et développement", "Le développement est une notion plus large que la seule hausse de la production. Il prend en compte des dimensions telles que la santé, l'éducation, les conditions de vie, les possibilités d'activité et l'accès aux services essentiels. Une économie peut connaître une croissance sans amélioration équivalente pour toute sa population."],
+          ["Inégalités et lecture des indicateurs", "Les inégalités peuvent concerner les revenus, le patrimoine, l'accès à l'éducation, à la santé ou à l'emploi. Le PIB par habitant est une moyenne : il ne décrit pas la distribution des ressources. Pour analyser une situation, il faut croiser plusieurs indicateurs, préciser leur période, leur source et leurs limites, sans déduire une causalité d'une simple corrélation."]
+        ],
+        summary: "La croissance mesure l'évolution de la production, tandis que le développement couvre plusieurs dimensions du bien-être. Les moyennes doivent être complétées par des indicateurs de répartition et d'accès aux services."
+      }
       }    ],
     exercises:[
       {question:"Une étudiante choisit de consacrer deux heures à réviser plutôt qu'à travailler. Comment appelle-t-on la valeur de la meilleure option abandonnée ?",answer:"Le coût d'opportunité.",explanation:"Le coût d'opportunité est la valeur de la meilleure alternative à laquelle on renonce."},
@@ -126,6 +141,16 @@ export const courseCatalog = {
         question: "Une entreprise ivoirienne achète une machine à un fournisseur étranger. S'agit-il d'une exportation ou d'une importation pour la Côte d'Ivoire ?",
         answer: "D'une importation de bien.",
         explanation: "Le bien entre dans l'économie ivoirienne depuis l'étranger. Le paiement associé constitue une transaction avec un non-résident."
+      },
+      {
+        question: "Le PIB réel d'un pays passe de 50 000 à 52 000 milliards de F CFA. Quel est son taux de croissance en volume sur la période ?",
+        answer: "4 %.",
+        explanation: "Le taux de variation est ((52 000 − 50 000) / 50 000) × 100 = 4 %. Le calcul suppose que les deux valeurs sont exprimées en volume et selon une base comparable."
+      },
+      {
+        question: "Pourquoi le PIB par habitant ne suffit-il pas à mesurer les inégalités ?",
+        answer: "Parce qu'il s'agit d'une moyenne qui ne montre pas comment les revenus ou la production sont répartis entre les habitants.",
+        explanation: "Deux pays ayant le même PIB par habitant peuvent présenter des répartitions très différentes. Il faut compléter la moyenne par des indicateurs de distribution et d'accès aux services."
       }    ],
     quiz:[
       {q:"Quel est le problème central étudié par l'économie ?",options:["La rareté et les choix","Uniquement la monnaie","Uniquement les entreprises"],correct:0,why:"L'économie étudie les choix effectués avec des ressources limitées."},
@@ -163,6 +188,18 @@ export const courseCatalog = {
         options: ["Les exportations dépassent les importations", "Les importations de biens dépassent les exportations de biens", "La monnaie nationale a nécessairement perdu toute sa valeur"],
         correct: 1,
         why: "Le solde commercial simplifié est calculé par exportations moins importations."
+      },
+      {
+        q: "Une hausse du PIB réel indique principalement :",
+        options: ["Une augmentation de la production en volume", "Une répartition nécessairement plus égalitaire des revenus", "Une disparition automatique du chômage"],
+        correct: 0,
+        why: "Le PIB réel suit l'évolution de la production en neutralisant les variations de prix selon la méthode retenue ; il ne décrit pas à lui seul la répartition ni l'emploi."
+      },
+      {
+        q: "Pourquoi faut-il compléter le PIB par habitant par d'autres indicateurs ?",
+        options: ["Parce qu'il est une moyenne qui ne décrit pas la distribution ni toutes les dimensions du bien-être", "Parce qu'il mesure uniquement les exportations", "Parce qu'il donne directement le revenu de chaque ménage"],
+        correct: 0,
+        why: "Le PIB par habitant est une moyenne de production et ne renseigne pas directement sur les écarts entre personnes ni sur la santé ou l'éducation."
       }    ]
   }
   ,
